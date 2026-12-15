@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use or modify this software, please cite it as below and let us know!"
+authors:
+  - family-names: "Sandoval"
+    given-names: "Fernanda"
+    email: "fernanda.sandoval@oca.eu"
+  - family-names: "Svincicka"
+    given-names: "Darja"
+    email: "darja.svincicka@students.uniroma2.eu"
+title: "EPIC: Ephemeris & Planetary Observation Calculator"
+version: 1.0.0
+date-released: 2026-12-15
+url: "https://github.com/FiSanC/EPIC"
+license: Apache-2.0
+
