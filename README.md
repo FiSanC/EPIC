@@ -41,7 +41,7 @@ __**EPIC/**__
     - Visualization of the different plot options (2D time series and 3D sky trajectory) 
   - README.md
     - Project documentation
-### In order to use:
+### In order to run:
 - Open the App in a Python terminal using main.py
 - To calculate the ephemerides:
   1. Select a planet of the given list
