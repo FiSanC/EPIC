@@ -1,4 +1,10 @@
 # EPIC
+
+Ephemeris for Planetary Identification and Calculation
+
+
+About
+
 Epic is a tool created to retrieve ephemerides of planets in the solar system.
 
 EPIC is released by Fernanda Sandoval and Darja Svincicka as a final project for the Astronomical Software Engineer course of the MASS program. 
