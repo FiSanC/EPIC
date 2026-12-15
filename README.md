@@ -26,7 +26,7 @@ __**EPIC/**__
   - export.py
     - Define the different exportation options for plots and tables (svg,pdf,png,jpeg, csv, fits)
   - main.py
-    - callable code to open the app (is another way to open the app)
+    - Callable to open the app
   - observability.py
     - Evaluates the observability of a planet over a given interval and returns a list of favorable observing periods
   - timezone_utils.py
