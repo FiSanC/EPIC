@@ -1134,8 +1134,3 @@ class EpicApp(tk.Tk):
                 "Export Error",
                 f"Could not save file:\n{error}"
             )
-
-
-if __name__ == "__main__":
-    app = EpicApp()
-    app.mainloop()
