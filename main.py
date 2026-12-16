@@ -1,9 +1,9 @@
 """
 EPIC – Main Module
+
 Entry point for launching the EPIC application.
 
 Authors:
-
     Darja Svincicka
     Fernanda Sandoval
 
