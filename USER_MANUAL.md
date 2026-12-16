@@ -120,7 +120,7 @@ EPIC supports exporting numerical data and graphical results.
 
 - If the application does not start, make sure all required dependencies are installed.
 - If ephemeris data cannot be retrieved, check your internet connection.
-- If an error occurs during calculation, verify that the selected input parameters are valid.
+
 
 
 
