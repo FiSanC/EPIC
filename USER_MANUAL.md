@@ -101,7 +101,7 @@ Provides graphical representations of planetary motion.
 Available visualisations include:
 
 * 2D Time-Series Plots: Show the evolution of selected planetary parameters over the specified time interval.
-* 3D Sky Trajectory: Displays the apparent trajectory of the planet in the sky, including its initial and final altitude and azimuth coordinates.
+* 3D Sky Trajectory: Shows the planet’s apparent path across the sky.
 
 ### 6.3 Best Observing Periods
 
