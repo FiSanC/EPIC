@@ -8,7 +8,7 @@
 
 EPIC is a software tool designed to help researchers and astronomers plan observations of Solar System planets. Users select a planet, a time interval and a geographical location. The application retrieves ephemeris data and evaluates observing conditions, considering the planet’s altitude, its angular separation from the Sun and the Sun’s altitude, to identify suitable observing periods.
 
-Results are displayed through graphs and the graphical interface, with options to export ephemeris data in CSV and FITS formats.
+The results, including ephemeris data, observing periods and visualisations of the planet’s apparent motion, are presented in the graphical interface.
 
 
 EPIC was developed by Fernanda Sandoval and Darja Svincicka as a final project for the Astronomical Software Engineering course of the Erasmus Mundus Joint Master’s programme in Astrophysics and Space Science (MASS).
