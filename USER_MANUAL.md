@@ -14,7 +14,7 @@ This manual provides instructions for installing, launching and operating the ap
 
 To run EPIC, the following are required:
 
-* Python 3.12 or newer
+* Python 3.12 or newer.
 * An internet connection for retrieving ephemeris data.
 * The Python packages listed in   `requirements.txt`.
 
