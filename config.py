@@ -1,10 +1,11 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 """
-Created on Tue Dec 15 14:18:09 2026
+EPIC – Configuration Module
 
-@author: darjasvincicka
-         fernandasandoval
+Stores default settings and parameters for EPIC.
+
+Authors:
+    Darja Svincicka
+    Fernanda Sandoval
 """
 
 from zoneinfo import ZoneInfo
