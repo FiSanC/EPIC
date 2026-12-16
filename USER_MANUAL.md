@@ -27,8 +27,6 @@ Download the EPIC repository from GitHub by selecting Code → Download ZIP.
 Alternatively, the repository can be cloned using Git:
 
 ```bash
-
-
 git clone YOUR_REPOSITORY_LINK
 ```
 
@@ -39,7 +37,6 @@ Open a terminal and navigate to the EPIC project directory.
 Install the required Python packages by running:
 
 ```bash
-
 pip install -r requirements.txt
 ```
 
@@ -48,7 +45,6 @@ pip install -r requirements.txt
 To launch the application, navigate to the project directory and execute:
 
 ```bash
-
 python main.py
 ```
 
@@ -56,39 +52,89 @@ The EPIC graphical user interface will open.
 
 ## 5. Using the Application
 
-1. Select the Solar System planet you want to observe.
-2. Enter the desired observation time interval in local time.
-3. Specify the geographical coordinates of your observing location.
-4. Run the calculation to retrieve ephemeris data from NASA JPL Horizons and evaluate the observing conditions.
-5. Review the results and identified suitable observing periods.
+### 5.1 Planet Selection
 
-## 6. Viewing and Exporting Results
+Select the Solar System planet you want to observe from the available list.
 
-EPIC presents the results through the graphical interface, including:
+### 5.2 Selecting an Observing Mode
 
-* Planetary ephemeris data.
-* Graphs showing the evolution of the planet’s apparent position over time.
-* Suitable observing periods based on the predefined observing criteria.
+EPIC provides three observing modes:
 
-Numerical results can be exported in CSV and FITS formats. Graphs can be exported in image and document formats.
+    **Observe Tonight**: Identifies an observing window for the current night.
+    **Find the Best Observation Period**: Searches for favourable observing windows over the next seven days.
+    **Custom Time Interval**: Searches for favourable observing windows within a user-defined time interval.
 
-## 7. Data Source
+### 5.3 Selecting the Time Step
+
+For each observing mode, the user must specify a time step for the calculation.
+
+The time step can be expressed in minutes (m) or hours (h).
+
+The two units should not be mixed in a single input. For example:
+
+* 90m – accepted.
+* 1h30m – not accepted.
+
+### 5.4 Specifying the Observer’s Location
+
+The application provides two location options:
+
+    **Default Location    **: Uses the predefined geographical coordinates for Nice, France.
+    **Custom Location    **: Allows the user to enter the desired geographical coordinates.
+
+The local time zone is automatically determined from the selected location using its latitude and longitude.
+
+### 5.5 Running the Calculation
+
+After selecting a planet, observing mode, time step and observing location, click Calculate Ephemerides to retrieve and process the required data.
+
+⸻
+
+## 6. Viewing Results
+
+Once the calculation is complete, EPIC displays three main types of results.
+
+### 6.1 Planetary Ephemeris
+
+Displays the available planetary ephemeris data for the selected planet and observation interval.
+
+### 6.2 Visualisation
+
+Provides graphical representations of planetary motion.
+
+Available visualisations include:
+
+* 2D Time-Series Plots: Show the evolution of selected planetary parameters over the specified time interval.
+* 3D Sky Trajectory: Displays the apparent trajectory of the planet in the sky, including its initial and final altitude and azimuth coordinates.
+
+### 6.3 Best Observing Periods
+
+Displays favourable observing periods for the selected planet within the specified time interval, based on the predefined observing criteria.
+
+⸻
+
+## 7. Exporting Results
+
+EPIC supports exporting numerical data and graphical results.
+
+Output	Available Formats
+Numerical data	CSV, FITS
+Graphical results	SVG, PDF, PNG, JPEG
+
+
+⸻
+
+## 8. Data Source
 
 EPIC uses the NASA JPL Horizons System as its primary external source of planetary ephemeris data.
 
-For additional information, visit:
+For additional information, visit: https://ssd.jpl.nasa.gov/horizons/
 
-https://ssd.jpl.nasa.gov/horizons/
 
-## 8. Project Structure
 
-The software follows a modular structure, with separate Python modules responsible for:
+⸻
 
-* Application entry point.
-* Default parameters and configuration.
-* Graphical user interface.
-* Ephemeris data retrieval.
-* Observability calculations.
-* Data visualisation.
-* Data export.
-* Time zone handling.
+## Authors
+
+Fernanda Sandoval and Darja Svincicka
+
