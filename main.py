@@ -1,5 +1,4 @@
 """
-
 EPIC – Main Module
 Entry point for launching the EPIC application.
 
@@ -9,7 +8,6 @@ Authors:
     Fernanda Sandoval
 
 """
-
 
 
 from gui import EpicApp
