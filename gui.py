@@ -779,6 +779,7 @@ class EpicApp(tk.Tk):
                         "No Suitable Nights",
                         f"No suitable observing periods found for "
                         f"{planet_name} in the next {SEARCH_DAYS} days."
+                    )
 
                 self.results = {
                     "planet": all_night_results[0]["planet"],
