@@ -12,7 +12,7 @@ The application provides planetary ephemeris data, visualisations of apparent pl
 
 EPIC was developed by Fernanda Sandoval and Darja Svincicka as a final project for the Astronomical Software Engineering course of the Erasmus Mundus Joint Master’s programme in Astrophysics and Space Science (MASS).
 
-⸻
+---
 
 ## Main Features
 
@@ -23,7 +23,7 @@ EPIC was developed by Fernanda Sandoval and Darja Svincicka as a final project f
 - Export of numerical data and graphical results.
 - Automatic time zone detection based on geographical coordinates.
 
-⸻
+---
 
 ## Requirements
 
@@ -31,7 +31,7 @@ EPIC was developed by Fernanda Sandoval and Darja Svincicka as a final project f
 - An internet connection.
 - Required Python packages listed in `requirements.txt`.
 
-⸻
+---
 
 
 ## Project Structure
@@ -67,19 +67,19 @@ EPIC/
 * requirements.txt
     * Lists the Python packages required to run the application.
 
-⸻
+---
 
 ## Data Source
 
 EPIC retrieves planetary ephemerides from the [NASA JPL Horizons System](https://ssd.jpl.nasa.gov/horizons/).
 
-⸻
+---
 
 ## Documentation
 
 For installation instructions and detailed guidance on using the application, see the [User Manual](USER_MANUAL.md).
 
-⸻
+---
 
 ## Authors
 
