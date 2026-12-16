@@ -1,12 +1,13 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 """
-Created on Tue Dec 15 14:18:10 2026
+EPIC – Observability Module
 
-@author: darjasvincicka
-         fernandasandoval
+Evaluates planetary observability and identifies favourable observing periods.
+
+Authors:
+
+    Darja Svincicka
+    Fernanda Sandoval
 """
-
 
 
 #!/usr/bin/env python3
