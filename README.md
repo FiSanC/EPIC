@@ -17,8 +17,7 @@ EPIC was developed by Fernanda Sandoval and Darja Svincicka as a final project f
 ## Main Features
 
 - Retrieval of planetary ephemerides from NASA JPL Horizons.
-- Evaluation of planetary observability.
-- Identification of favourable observing periods.
+- Evaluation of planetary observability and identification of favourable observing periods.
 - 2D and 3D visualisation of planetary motion.
 - Export of numerical data and graphical results.
 - Automatic time zone detection based on geographical coordinates.
