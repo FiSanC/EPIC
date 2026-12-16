@@ -1,10 +1,11 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 """
-Created on Tue Dec 15 14:36:49 2026
+EPIC – Export Module
 
-@author: darjasvincicka
-         fernandasandoval
+Export of numerical data and graphical results.
+
+Authors:
+    Darja Svincicka
+    Fernanda Sandoval
 """
 
 
