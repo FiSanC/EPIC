@@ -1,9 +1,8 @@
 # EPIC
 
-Ephemeris for Planetary Identification and Calculation
+*Ephemeris for Planetary Identification and Calculation*
 
-
-⸻
+---
 
 ## About
 
