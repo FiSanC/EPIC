@@ -60,9 +60,9 @@ Select the Solar System planet you want to observe from the available list.
 
 EPIC provides three observing modes:
 
-    **Observe Tonight**: Identifies an observing window for the current night.
-    **Find the Best Observation Period**: Searches for favourable observing windows over the next seven days.
-    **Custom Time Interval**: Searches for favourable observing windows within a user-defined time interval.
+- **Observe Tonight:** Identifies an observing window for the current night.
+- **Find the Best Observation Period:** Searches for favourable observing windows over the next seven days.
+- **Custom Time Interval:** Searches for favourable observing windows within a user-defined time interval.
 
 ### 5.3 Selecting the Time Step
 
@@ -72,21 +72,21 @@ The time step can be expressed in minutes (m) or hours (h).
 
 The two units should not be mixed in a single input. For example:
 
-* 90m – accepted.
-* 1h30m – not accepted.
+- `90m` — accepted.
+- `1h30m` — not accepted.
 
 ### 5.4 Specifying the Observer’s Location
 
 The application provides two location options:
 
-    **Default Location    **: Uses the predefined geographical coordinates for Nice, France.
-    **Custom Location    **: Allows the user to enter the desired geographical coordinates.
+- **Default Location:** Uses the predefined geographical coordinates for Nice, France.
+- **Custom Location:** Allows the user to enter the desired geographical coordinates.
 
 The local time zone is automatically determined from the selected location using its latitude and longitude.
 
 ### 5.5 Running the Calculation
 
-After selecting a planet, observing mode, time step and observing location, click Calculate Ephemerides to retrieve and process the required data.
+After selecting a planet, observing mode, time step and observing location, click **Calculate Ephemerides** to retrieve and process the required data.
 
 ⸻
 
@@ -117,9 +117,10 @@ Displays favourable observing periods for the selected planet within the specifi
 
 EPIC supports exporting numerical data and graphical results.
 
-Output	Available Formats
-Numerical data	CSV, FITS
-Graphical results	SVG, PDF, PNG, JPEG
+| Output | Available Formats |
+|:---|:---|
+| Numerical data | CSV, FITS |
+| Graphical results | SVG, PDF, PNG, JPEG |
 
 
 ⸻
@@ -128,7 +129,7 @@ Graphical results	SVG, PDF, PNG, JPEG
 
 EPIC uses the NASA JPL Horizons System as its primary external source of planetary ephemeris data.
 
-For additional information, visit: https://ssd.jpl.nasa.gov/horizons/
+For additional information, visit the [NASA JPL Horizons System](https://ssd.jpl.nasa.gov/horizons/).
 
 
 
