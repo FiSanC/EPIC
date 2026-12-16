@@ -10,6 +10,8 @@ EPIC is a software tool designed to assist researchers and astronomers in planni
 
 This manual provides instructions for installing, launching and operating the application.
 
+---
+
 ## 2. System Requirements
 
 To run EPIC, the following are required:
@@ -19,6 +21,8 @@ To run EPIC, the following are required:
 * The Python packages listed in  `requirements.txt`.
 
 ## 3. Installation
+
+---
 
 ### 3.1 Downloading the Software
 
@@ -33,6 +37,7 @@ Install the required Python packages by running:
 ```bash
 pip install -r requirements.txt
 ```
+---
 
 ## 4. Running EPIC
 
@@ -43,6 +48,8 @@ python main.py
 ```
 
 The EPIC graphical user interface will open.
+
+---
 
 ## 5. Using the Application
 
@@ -84,7 +91,7 @@ The local time zone is automatically determined from the selected location using
 
 After selecting a planet, observing mode, time step and observing location, click **Calculate Ephemerides** to retrieve and process the required data.
 
-⸻
+---
 
 ## 6. Viewing Results
 
@@ -107,7 +114,7 @@ Available visualisations include:
 
 Displays favourable observing periods for the selected planet within the specified time interval, based on the predefined observing criteria.
 
-⸻
+---
 
 ## 7. Exporting Results
 
@@ -117,6 +124,8 @@ EPIC supports exporting numerical data and graphical results.
 |:---|:---|
 | Numerical data | CSV, FITS |
 | Graphical results | SVG, PDF, PNG, JPEG |
+
+---
 
 ## 8. Troubleshooting
 
