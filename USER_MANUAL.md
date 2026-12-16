@@ -16,7 +16,7 @@ To run EPIC, the following are required:
 
 * Python 3.12 or newer.
 * An internet connection for retrieving ephemeris data.
-* The Python packages listed in   `requirements.txt`.
+* The Python packages listed in  `requirements.txt`.
 
 ## 3. Installation
 
@@ -122,20 +122,11 @@ EPIC supports exporting numerical data and graphical results.
 | Numerical data | CSV, FITS |
 | Graphical results | SVG, PDF, PNG, JPEG |
 
+## 8. Troubleshooting
 
-⸻
-
-## 8. Data Source
-
-EPIC uses the NASA JPL Horizons System as its primary external source of planetary ephemeris data.
-
-For additional information, visit the [NASA JPL Horizons System](https://ssd.jpl.nasa.gov/horizons/).
+- If the application does not start, make sure all required dependencies are installed.
+- If ephemeris data cannot be retrieved, check your internet connection.
+- If an error occurs during calculation, verify that the selected input parameters are valid.
 
 
-
-⸻
-
-## Authors
-
-Fernanda Sandoval and Darja Svincicka
 
