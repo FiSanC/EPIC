@@ -39,33 +39,38 @@ The code is organised into a modular structure, with separate Python modules res
 
 EPIC/
 
+gui.py
 
+    Contains the main graphical interface of EPIC.
 
-* gui.py
-    * Implements the main graphical user interface.
-* config.py
-    * Defines the default observing location, time zone and observation interval.
-    * Stores the three available observing modes and default configuration parameters.
-* ephemeris.py
-    * Retrieves planetary ephemerides from NASA JPL Horizons.
-    * Calculates planetary positions for the selected time interval, time step and observer location.
-    * Calculates the Sun’s altitude for the selected observing location and time interval.
-* observability.py
-    * Evaluates the observability of a planet over a given time interval.
-    * Identifies and returns favourable observing periods.
-* visualization.py
-    * Generates the available graphical representations, including 2D time-series plots and 3D sky trajectories.
-* export.py
-    * Provides export options for numerical data and graphical results.
-    * Supports SVG, PDF, PNG, JPEG, CSV and FITS formats.
-* main.py
-    * Application entry point used to launch the software.
-* timezone_utils.py
-    * Determines the local time zone from geographical coordinates (latitude and longitude).
-    * Returns the corresponding IANA time zone name (e.g. Europe/Paris).
-* requirements.txt
-    * Lists the Python packages required to run the application.
+config.py
+    Stores default settings, planet IDs and observing criteria.
 
+ephemeris.py
+    Retrieves planetary data from NASA JPL Horizons.
+    Retrieves the Sun's altitude.
+
+observability.py
+    Checks whether a planet is suitable for observation.
+    Finds favourable observing periods.
+
+visualization.py
+    Creates 2D plots and 3D views of planetary motion.
+
+export.py
+    Exports numerical data and graphs.
+    Supports SVG, PDF, PNG, JPEG, CSV and FITS formats.
+
+main.py
+    Launches the EPIC application.
+
+timezone_utils.py
+    Finds the local time zone using geographic coordinates.
+
+requirements.txt
+    Lists the Python packages needed to run EPIC.
+
+    
 ---
 
 ## Data Source
