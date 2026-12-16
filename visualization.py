@@ -1,5 +1,4 @@
 """
-
 EPIC – Visualization Module
 
 Provides 2D and 3D visualisation of planetary motion.
