@@ -24,12 +24,6 @@ To run EPIC, the following are required:
 
 Download the EPIC repository from GitHub by selecting Code → Download ZIP.
 
-Alternatively, the repository can be cloned using Git:
-
-```bash
-git clone YOUR_REPOSITORY_LINK
-```
-
 ### 3.2 Installing Dependencies
 
 Open a terminal and navigate to the EPIC project directory.
