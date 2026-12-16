@@ -768,24 +768,17 @@ class EpicApp(tk.Tk):
                         step, lat, lon, elev
                     )
 
+                    all_night_results.append(night_results)
+
                     if night_periods:
                         suitable_nights += 1
-                        all_night_results.append(night_results)
                         self.favourable_periods.extend(night_periods)
 
                 if not self.favourable_periods:
-                    self.results = None
-                    self.populate_table()
-                    self.update_favourable_text()
-                    self.fig.clear()
-                    self.canvas.draw()
-
                     messagebox.showinfo(
                         "No Suitable Nights",
                         f"No suitable observing periods found for "
                         f"{planet_name} in the next {SEARCH_DAYS} days."
-                    )
-                    return
 
                 self.results = {
                     "planet": all_night_results[0]["planet"],
