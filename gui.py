@@ -567,7 +567,7 @@ class EpicApp(tk.Tk):
     def show_about_app(self):
         messagebox.showinfo(
             "About EPIC",
-            "EPIC (Ephemeris & Planetary Observation Calculator)\n\n"
+            "EPIC (Ephemeris for Planetary Identification & Calculation)\n\n"
             "Computes topocentric planetary ephemerides using NASA JPL Horizons.\n"
             "Evaluates nightly observing windows based on target Alt/Az "
             "coordinates and solar elongation, giving the best observing "
