@@ -14,11 +14,33 @@ EPIC was developed by Fernanda Sandoval and Darja Svincicka as a final project f
 
 ⸻
 
+## Main Features
+
+- Retrieval of planetary ephemerides from NASA JPL Horizons.
+- Evaluation of planetary observability.
+- Identification of favourable observing periods.
+- 2D and 3D visualisation of planetary motion.
+- Export of numerical data and graphical results.
+- Automatic time zone detection based on geographical coordinates.
+
+⸻
+
+## Requirements
+
+- Python 3.12 or newer.
+- An internet connection.
+- Required Python packages listed in `requirements.txt`.
+
+⸻
+
+
 ## Project Structure
 
 The code is organised into a modular structure, with separate Python modules responsible for different application functionalities.
 
 EPIC/
+
+
 
 * gui.py
     * Implements the main graphical user interface.
@@ -26,7 +48,7 @@ EPIC/
     * Defines the default observing location, time zone and observation interval.
     * Stores the three available observing modes and default configuration parameters.
 * ephemeris.py
-    * Retrieves planetary ephemeris data from NASA JPL Horizons.
+    * Retrieves planetary ephemerides from NASA JPL Horizons.
     * Calculates planetary positions for the selected time interval, time step and observer location.
     * Calculates the Sun’s altitude for the selected observing location and time interval.
 * observability.py
@@ -47,10 +69,15 @@ EPIC/
 
 ⸻
 
+## Data Source
+
+EPIC retrieves planetary ephemerides from the [NASA JPL Horizons System](https://ssd.jpl.nasa.gov/horizons/).
+
+⸻
+
 ## Documentation
 
-For installation instructions, application usage see the User Manual.
-
+For installation instructions and detailed guidance on using the application, see the [User Manual](USER_MANUAL.md).
 
 ⸻
 
