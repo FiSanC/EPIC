@@ -1,5 +1,12 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
+"""
+EPIC – GUI Module
+
+Implements the graphical user interface of EPIC.
+
+Authors:
+    Darja Svincicka
+    Fernanda Sandoval
+"""
 
 # ============================================================
 # IMPORTS
