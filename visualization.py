@@ -1,10 +1,14 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 """
-Created on Tue Dec 15 14:35:28 2026
 
-@author: darjasvincicka
-         fernandasandoval
+EPIC – Visualization Module
+
+Provides 2D and 3D visualisation of planetary motion.
+
+Authors:
+
+    Darja Svincicka
+    Fernanda Sandoval
+
 """
 
 
@@ -12,9 +16,8 @@ Created on Tue Dec 15 14:35:28 2026
 import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
-
 from datetime import datetime
-from matplotlib.figure import Figure
+
 
 
 # ============================================================
@@ -279,7 +282,7 @@ def draw_time_series(ax, results, planet_name, parameter):
 
 
 # ============================================================
-# STANDALONE SKY TRAJECTORY
+# 3D SKY TRAJECTORY PLOT
 # ============================================================
 
 def plot_sky_trajectory(results, planet_name):
