@@ -60,11 +60,11 @@ The EPIC graphical user interface will open.
 2. Enter the desired observation time interval in local time.
 3. Specify the geographical coordinates of your observing location.
 4. Run the calculation to retrieve ephemeris data from NASA JPL Horizons and evaluate the observing conditions.
-5. Review the calculated results and identified suitable observing periods.
+5. Review the results and identified suitable observing periods.
 
 ## 6. Viewing and Exporting Results
 
-EPIC presents the calculated results through the graphical interface, including:
+EPIC presents the results through the graphical interface, including:
 
 * Planetary ephemeris data.
 * Graphs showing the evolution of the planet’s apparent position over time.
