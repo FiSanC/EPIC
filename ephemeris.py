@@ -1,12 +1,13 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 """
-Created on Tue Dec 15 14:18:10 2026
+EPIC – Ephemeris Module
 
-@author: darjasvincicka
-         fernandasandoval
+Retrieves planetary ephemerides from NASA JPL Horizons
+for the selected observer location and time interval.
+
+Authors:
+    Darja Svincicka
+    Fernanda Sandoval
 """
-
 
 
 import numpy as np
