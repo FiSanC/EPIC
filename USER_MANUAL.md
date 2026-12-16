@@ -27,6 +27,7 @@ To run EPIC, the following are required:
 ### 3.1 Downloading the Software
 
 Download the EPIC repository from GitHub by selecting Code → Download ZIP.
+Extract the downloaded ZIP archive (if it has not been extracted automatically).
 
 ### 3.2 Installing Dependencies
 
