@@ -35,42 +35,42 @@ EPIC was developed by Fernanda Sandoval and Darja Svincicka as a final project f
 
 ## Project Structure
 
-The code is organised into a modular structure, with separate Python modules responsible for different application functionalities.
+The code is organised into separate Python modules, each responsible for a specific part of the application.
 
+```text
 EPIC/
-
-gui.py
-
-    Contains the main graphical interface of EPIC.
-
-config.py
-    Stores default settings, planet IDs and observing criteria.
-
-ephemeris.py
-    Retrieves planetary data from NASA JPL Horizons.
-    Retrieves the Sun's altitude.
-
-observability.py
-    Checks whether a planet is suitable for observation.
-    Finds favourable observing periods.
-
-visualization.py
-    Creates 2D plots and 3D views of planetary motion.
-
-export.py
-    Exports numerical data and graphs.
-    Supports SVG, PDF, PNG, JPEG, CSV and FITS formats.
-
-main.py
-    Launches the EPIC application.
-
-timezone_utils.py
-    Finds the local time zone using geographic coordinates.
-
-requirements.txt
+│
+├── gui.py
+│   Contains the main graphical interface of EPIC.
+│
+├── config.py
+│   Stores default settings, planet IDs and observing criteria.
+│
+├── ephemeris.py
+│   Retrieves planetary data from NASA JPL Horizons.
+│   Retrieves the Sun's altitude.
+│
+├── observability.py
+│   Checks whether a planet is suitable for observation.
+│   Finds favourable observing periods.
+│
+├── visualization.py
+│   Creates 2D plots and 3D views of planetary motion.
+│
+├── export.py
+│   Exports numerical data and graphs.
+│   Supports SVG, PDF, PNG, JPEG, CSV and FITS formats.
+│
+├── main.py
+│   Launches the EPIC application.
+│
+├── timezone_utils.py
+│   Finds the local time zone using geographic coordinates.
+│
+└── requirements.txt
     Lists the Python packages needed to run EPIC.
 
-    
+```
 ---
 
 ## Data Source
