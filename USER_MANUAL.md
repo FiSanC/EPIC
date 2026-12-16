@@ -54,7 +54,7 @@ Select the Solar System planet you want to observe from the available list.
 
 EPIC provides three observing modes:
 
-- **Observe Tonight:** Identifies an observing window for the current night.
+- **Observe Tonight:** Finds suitable observing periods for the current night.
 - **Find the Best Observation Period:** Searches for favourable observing windows over the next seven days.
 - **Custom Time Interval:** Searches for favourable observing windows within a user-defined time interval.
 
