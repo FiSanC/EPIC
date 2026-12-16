@@ -60,7 +60,7 @@ EPIC provides three observing modes:
 
 ### 5.3 Selecting the Time Step
 
-For each observing mode, the user must specify a time step for the calculation.
+For each observing mode, the user must select a time step for data retrieval.
 
 The time step can be expressed in minutes (m) or hours (h).
 
