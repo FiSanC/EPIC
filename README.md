@@ -6,9 +6,9 @@
 
 ## About
 
-EPIC is a Python-based application designed to retrieve planetary ephemerides from the NASA JPL Horizons System and assist users in planning observations of Solar System planets.
+EPIC is a Python-based application designed to retrieve ephemerides of selected planets from the NASA JPL Horizons System and assist users in identifying suitable observation periods.
 
-The application provides planetary ephemeris data, visualisations of apparent planetary motion, and identifies favourable observing periods based on selected observing criteria.
+The application provides planetary ephemeris data, visualisations of apparent planetary motion, and identifies favourable observing periods based on predefined observing criteria.
 
 EPIC was developed by Fernanda Sandoval and Darja Svincicka as a final project for the Astronomical Software Engineering course of the Erasmus Mundus Joint Master’s programme in Astrophysics and Space Science (MASS).
 
