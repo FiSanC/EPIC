@@ -62,6 +62,8 @@ EPIC provides three observing modes:
 
 For each observing mode, the user must select a time step for data retrieval.
 
+A time step of 30 minutes is recommended.
+
 The time step can be expressed in minutes (m) or hours (h).
 
 The two units should not be mixed in a single input. For example:
