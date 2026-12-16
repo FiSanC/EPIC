@@ -20,9 +20,9 @@ To run EPIC, the following are required:
 * An internet connection for retrieving ephemeris data.
 * The Python packages listed in  `requirements.txt`.
 
-## 3. Installation
-
 ---
+
+## 3. Installation
 
 ### 3.1 Downloading the Software
 
