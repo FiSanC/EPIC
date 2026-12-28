@@ -1,5 +1,7 @@
 # EPIC
 
+![EPIC banner](https://github.com/user-attachments/assets/b1751c7b-5052-4c6f-8c57-43076694c8c1)
+
 *Ephemeris for Planetary Identification and Calculation*
 
 ---
