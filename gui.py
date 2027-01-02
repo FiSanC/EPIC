@@ -11,7 +11,7 @@ Authors:
 # ============================================================
 # IMPORTS
 # ============================================================
-
+import time
 import tkinter as tk
 from tkinter import ttk, messagebox, filedialog
 
@@ -692,6 +692,8 @@ class EpicApp(tk.Tk):
         self.btn_calculate.config(state="disabled")
         self.update_idletasks()
 
+        calculation_start = time.perf_counter()
+
         try:
 
             # Option 1: Observe tonight
@@ -853,6 +855,8 @@ class EpicApp(tk.Tk):
                     planet_name, start_dt, stop_dt,
                     step, lat, lon, elev
                 )
+            calculation_time = time.perf_counter() - calculation_start
+            print(f"Calculation time: {calculation_time:.3f} seconds")        
 
         except Exception as error:
             messagebox.showerror(
